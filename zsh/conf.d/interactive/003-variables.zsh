@@ -11,6 +11,9 @@ export HOMEBREW_NO_ENV_HINTS=1
 # zsh-autosuggestions
 export ZSH_AUTOSUGGEST_STRATEGY=(history completion)
 
+# jeffreytse/zsh-vi-mode
+export ZVM_SYSTEM_CLIPBOARD_ENABLED=true
+
 export HISTFILE="$HOME/.zsh_history"
 export HISTSIZE=10000
 export SAVEHIST=10000
