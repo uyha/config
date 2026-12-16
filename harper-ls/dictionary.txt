@@ -216,6 +216,7 @@ al
 altrad
 autec
 autocmds
+autocommit
 b00
 b01
 b10
@@ -229,6 +230,7 @@ chả
 clangd
 cmake
 configurability
+conn
 coord
 cpp
 dataframe
@@ -254,10 +256,12 @@ inproc
 inter-process
 inventus
 jose
+kapi
 kcal
 kewazo
 kio
 klient
+kmodels
 kollector
 kwz
 kz
@@ -299,6 +303,7 @@ py
 pydantic
 pyrefly
 python3
+re-arms
 req
 rhs
 s
@@ -329,7 +334,9 @@ ttymxc1
 ttymxc4
 txt
 tyfu
+typer
 tz
+tzdata
 uWS's
 uncopyable
 unmoveable
@@ -339,6 +346,7 @@ uv
 v1
 v2
 vibot
+vibot's
 x4
 x8
 xB
