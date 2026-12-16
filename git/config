@@ -74,3 +74,6 @@
 
 [url "git@github.com"]
   insteadof = "gh"
+
+[remote.origin]
+  prune = true
