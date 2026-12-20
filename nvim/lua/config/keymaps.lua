@@ -34,3 +34,9 @@ vim.keymap.set("n", "<M-C>", function()
   vim.fn.setreg(vim.v.register or "+", path, "c")
   vim.notify("Current absolute file path copied")
 end)
+
+vim.keymap.set(
+  "n",
+  "<M-q>",
+  function() vim.api.nvim_buf_clear_namespace(0, vim.api.nvim_create_namespace("nvim.multicursor"), 0, -1) end
+)
