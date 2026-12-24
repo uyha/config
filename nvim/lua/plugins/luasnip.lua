@@ -1533,7 +1533,7 @@ return {
             type = i(3, "type"),
             amount = i(4, "0.00"),
             unit = i(5, "EUR"),
-            from = i(6, "Nordea"),
+            from = i(6, "Liab:Nordea"),
           }
         )
       ),
