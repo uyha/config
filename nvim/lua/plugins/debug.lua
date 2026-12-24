@@ -18,6 +18,19 @@ return {
     ---@module 'dap-view'
     ---@type dapview.Config
     opts = {
+      winbar = {
+        sections = { "watches", "scopes", "threads" },
+        default_section = "scopes",
+        controls = {
+          enabled = true,
+        },
+      },
+      windows = {
+        position = "left",
+        terminal = {
+          position = "below",
+        },
+      },
       auto_toggle = true,
     },
   },
