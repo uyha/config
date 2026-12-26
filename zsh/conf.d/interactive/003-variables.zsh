@@ -40,3 +40,5 @@ if exists nvim; then
   export SUDO_EDITOR=$(which nvim)
   export EDITOR=$(which nvim)
 fi
+
+export ZIG_BUILD_ERROR_STYLE=minimal_clear
