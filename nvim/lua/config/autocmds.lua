@@ -18,6 +18,14 @@ vim.api.nvim_create_autocmd({ "FileType" }, {
 })
 
 vim.api.nvim_create_autocmd({ "FileType" }, {
+  pattern = { "zig" },
+  callback = function()
+    -- Continue multiline strings (`\\`) like comments.
+    vim.opt_local.comments:append([[:\\]])
+  end,
+})
+
+vim.api.nvim_create_autocmd({ "FileType" }, {
   pattern = { "javascript", "typescript" },
   callback = function() vim.bo.textwidth = 88 end,
 })
